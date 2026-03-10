@@ -1,0 +1,47 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Afzal Subhani Portfolio{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+<header>
+    <nav>
+        <div>
+            <h2>Afzal Subhani</h2>
+            <p>Developer Portfolio</p>
+        </div>
+        <ul>
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'projects' %}">Projects</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section>
+        {% block hero %}{% endblock %}
+    </section>
+    <section>
+        {% block content %}{% endblock %}
+    </section>
+</main>
+
+<footer>
+    <hr>
+    <div>
+        <h3>Afzal Subhani</h3>
+        <p>Computer Science Student | Web Developer | Machine Learning Learner</p>
+    </div>
+    <div>
+        <p>Email: afzaalsubhnai1234@email.com</p>
+        <p>GitHub: BlueSky23895.com</p>
+    </div>
+    <p>© 2026 Afzal Subhani. All rights reserved.</p>
+</footer>
+</body>
+</html>
